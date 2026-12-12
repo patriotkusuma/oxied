@@ -31,6 +31,35 @@
 
 ---
 
+## Screenshots
+
+<p align="center">
+<table>
+  <tr>
+    <td align="center"><strong>Shield (DNS &amp; Hosts)</strong></td>
+    <td align="center"><strong>Cleaner (Rust I/O &amp; SHA-256)</strong></td>
+    <td align="center"><strong>App Manager &amp; Firewall</strong></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/01-shield.png" width="220" alt="Shield Tab" /></td>
+    <td><img src="assets/screenshots/02-cleaner.png" width="220" alt="Cleaner Tab" /></td>
+    <td><img src="assets/screenshots/03-apps.png" width="220" alt="App Manager Tab" /></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Game Booster</strong></td>
+    <td align="center"><strong>Kernel HUD &amp; MIUI 14</strong></td>
+    <td align="center"><strong>Floating Game Sidebar</strong></td>
+  </tr>
+  <tr>
+    <td><img src="assets/screenshots/04-game.png" width="220" alt="Game Booster Tab" /></td>
+    <td><img src="assets/screenshots/05-kernel.png" width="220" alt="Kernel Tweaker Tab" /></td>
+    <td><img src="assets/screenshots/06-game-sidebar.png" width="220" alt="Floating Game Sidebar" /></td>
+  </tr>
+</table>
+</p>
+
+---
+
 ## Core Modules
 
 ### 1. Shield (Ad-Blocker & Privacy)
