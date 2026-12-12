@@ -1,0 +1,6 @@
+-keep class com.oxied.app.nativebridge.** { *; }
+-keep class com.oxied.app.vpn.** { *; }
+-keep class com.oxied.app.shizuku.** { *; }
+-keep class rikka.shizuku.** { *; }
+-keepattributes *Annotation*
+-keep class com.oxied.app.root.** { *; }
